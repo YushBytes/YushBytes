@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-11-28 (UTC)**
+📅 **2026-11-29 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Attack Policy Selection can Mislead Monitor Evaluators** — *Charlie Griffin et al.* ([link](http://arxiv.org/abs/2611.34934v1))
+> **When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL** — *Haowen Hou et al.* ([link](http://arxiv.org/abs/2611.34777v1))
 
 💬 Quote of the day:
-> In God we trust, all others bring data. — W. Edwards Deming
+> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
 
 <!--END_SECTION:live-->
 
