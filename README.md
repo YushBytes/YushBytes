@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-11-30 (UTC)**
+📅 **2026-12-02 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **A Quantum Duality for Grokking Transformers** — *Yu-An Chen et al.* ([link](http://arxiv.org/abs/2611.37934v1))
+> Couldn't reach arXiv today (HTTP Error 403: Forbidden) — check back tomorrow.
 
 💬 Quote of the day:
-> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
+> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
 
 <!--END_SECTION:live-->
 
