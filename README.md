@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-02 (UTC)**
+📅 **2026-12-03 (UTC)**
 
 📄 Today's random paper from arXiv:
-> Couldn't reach arXiv today (HTTP Error 403: Forbidden) — check back tomorrow.
+> **Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System** — *Ding Lin Lee et al.* ([link](http://arxiv.org/abs/2612.04234v1))
 
 💬 Quote of the day:
-> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
+> In God we trust, all others bring data. — W. Edwards Deming
 
 <!--END_SECTION:live-->
 
