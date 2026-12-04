@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-03 (UTC)**
+📅 **2026-12-04 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System** — *Ding Lin Lee et al.* ([link](http://arxiv.org/abs/2612.04234v1))
+> **A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems** — *Yossi Daniel et al.* ([link](http://arxiv.org/abs/2612.06175v1))
 
 💬 Quote of the day:
 > In God we trust, all others bring data. — W. Edwards Deming
