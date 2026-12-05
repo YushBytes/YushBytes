@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-04 (UTC)**
+📅 **2026-12-05 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **A Mixed-Integer Optimization Approach for Finite 2D Tiling Problems** — *Yossi Daniel et al.* ([link](http://arxiv.org/abs/2612.06175v1))
+> **Agentic Geometric Perception** — *Seokju Cho et al.* ([link](http://arxiv.org/abs/2612.06322v1))
 
 💬 Quote of the day:
-> In God we trust, all others bring data. — W. Edwards Deming
+> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
 
 <!--END_SECTION:live-->
 
