@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-05 (UTC)**
+📅 **2026-12-06 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Agentic Geometric Perception** — *Seokju Cho et al.* ([link](http://arxiv.org/abs/2612.06322v1))
+> **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models** — *Jiahang Bai et al.* ([link](http://arxiv.org/abs/2612.06133v1))
 
 💬 Quote of the day:
-> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
+> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
 
 <!--END_SECTION:live-->
 
