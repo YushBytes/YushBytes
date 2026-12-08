@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-07 (UTC)**
+📅 **2026-12-08 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization** — *Xinyu Guo et al.* ([link](http://arxiv.org/abs/2612.07926v1))
+> **When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift** — *Jinmyeong An et al.* ([link](http://arxiv.org/abs/2612.11614v1))
 
 💬 Quote of the day:
 > A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
