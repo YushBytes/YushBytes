@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-08 (UTC)**
+📅 **2026-12-09 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift** — *Jinmyeong An et al.* ([link](http://arxiv.org/abs/2612.11614v1))
+> **Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models** — *Sike Xiang et al.* ([link](http://arxiv.org/abs/2612.13589v1))
 
 💬 Quote of the day:
-> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
+> In God we trust, all others bring data. — W. Edwards Deming
 
 <!--END_SECTION:live-->
 
