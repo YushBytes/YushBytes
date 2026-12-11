@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-10 (UTC)**
+📅 **2026-12-11 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **MoLaW: Motion-Aligned Laplace-Pole Memory with Wavelet Refinement for All-in-One Video Restoration** — *Zhuodong Jiang et al.* ([link](http://arxiv.org/abs/2612.15315v1))
+> **MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature** — *Ehsan Qader et al.* ([link](http://arxiv.org/abs/2612.16907v1))
 
 💬 Quote of the day:
-> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
+> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
 
 <!--END_SECTION:live-->
 
