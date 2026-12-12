@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-11 (UTC)**
+📅 **2026-12-12 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **MatScout: Evidence-Grounded Materials Property Extraction from Scientific Literature** — *Ehsan Qader et al.* ([link](http://arxiv.org/abs/2612.16907v1))
+> **Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning** — *Srivatsa Kulkarni et al.* ([link](http://arxiv.org/abs/2612.17192v1))
 
 💬 Quote of the day:
-> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
+> The best way to predict the future is to invent it. — Alan Kay
 
 <!--END_SECTION:live-->
 
