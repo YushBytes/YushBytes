@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-12 (UTC)**
+📅 **2026-12-13 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Interpretable Informal Settlement Detection via 2D/3D Building Morphology and Unsupervised Machine Learning** — *Srivatsa Kulkarni et al.* ([link](http://arxiv.org/abs/2612.17192v1))
+> **PhysHow: Grounding Procedural Knowledge into Physical Experience** — *Jieneng Chen et al.* ([link](http://arxiv.org/abs/2612.17324v1))
 
 💬 Quote of the day:
-> The best way to predict the future is to invent it. — Alan Kay
+> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
 
 <!--END_SECTION:live-->
 
