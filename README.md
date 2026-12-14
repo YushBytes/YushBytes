@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-13 (UTC)**
+📅 **2026-12-14 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **PhysHow: Grounding Procedural Knowledge into Physical Experience** — *Jieneng Chen et al.* ([link](http://arxiv.org/abs/2612.17324v1))
+> **Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification** — *Xin Tian et al.* ([link](http://arxiv.org/abs/2612.18876v1))
 
 💬 Quote of the day:
 > Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
