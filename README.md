@@ -45,10 +45,10 @@ print(me.say_hi())
 📅 **2026-12-16 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems** — *Loc Nguyen et al.* ([link](http://arxiv.org/abs/2612.22716v1))
+> **Uniform Convergence for VC Classes under Dobrushin Dependence** — *Zhengbin Chen et al.* ([link](http://arxiv.org/abs/2612.24970v1))
 
 💬 Quote of the day:
-> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
+> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
 
 <!--END_SECTION:live-->
 
