@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-14 (UTC)**
+📅 **2026-12-16 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification** — *Xin Tian et al.* ([link](http://arxiv.org/abs/2612.18876v1))
+> **SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems** — *Loc Nguyen et al.* ([link](http://arxiv.org/abs/2612.22716v1))
 
 💬 Quote of the day:
-> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
+> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
 
 <!--END_SECTION:live-->
 
