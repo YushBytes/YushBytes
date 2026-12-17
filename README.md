@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-16 (UTC)**
+📅 **2026-12-17 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Uniform Convergence for VC Classes under Dobrushin Dependence** — *Zhengbin Chen et al.* ([link](http://arxiv.org/abs/2612.24970v1))
+> **When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI** — *Andrew T. Cadotte* ([link](http://arxiv.org/abs/2612.27093v1))
 
 💬 Quote of the day:
-> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
+> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
 
 <!--END_SECTION:live-->
 
