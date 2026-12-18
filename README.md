@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-17 (UTC)**
+📅 **2026-12-18 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **When Encryption Falls: Information-Theoretic Containment of Self-Replicating AI** — *Andrew T. Cadotte* ([link](http://arxiv.org/abs/2612.27093v1))
+> **CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion** — *Xiyuan Wei et al.* ([link](http://arxiv.org/abs/2612.29373v1))
 
 💬 Quote of the day:
-> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
+> The best way to predict the future is to invent it. — Alan Kay
 
 <!--END_SECTION:live-->
 
