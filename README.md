@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-18 (UTC)**
+📅 **2026-12-19 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **CARDIO: An Echocardiography Foundation Model through Decoupled Self-supervised Learning of Cardiac Structure and Motion** — *Xiyuan Wei et al.* ([link](http://arxiv.org/abs/2612.29373v1))
+> **Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding** — *Tommaso Galliena et al.* ([link](http://arxiv.org/abs/2612.29421v1))
 
 💬 Quote of the day:
 > The best way to predict the future is to invent it. — Alan Kay
