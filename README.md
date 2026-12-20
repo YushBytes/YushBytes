@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-19 (UTC)**
+📅 **2026-12-20 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding** — *Tommaso Galliena et al.* ([link](http://arxiv.org/abs/2612.29421v1))
+> **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models** — *Zhongjing Du et al.* ([link](http://arxiv.org/abs/2612.29356v1))
 
 💬 Quote of the day:
-> The best way to predict the future is to invent it. — Alan Kay
+> In God we trust, all others bring data. — W. Edwards Deming
 
 <!--END_SECTION:live-->
 
