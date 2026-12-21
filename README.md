@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-20 (UTC)**
+📅 **2026-12-21 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models** — *Zhongjing Du et al.* ([link](http://arxiv.org/abs/2612.29356v1))
+> **Villanova-2B: European Open Multilingual and Multimodal Language Models** — *Stefano Simonazzi et al.* ([link](http://arxiv.org/abs/2612.31152v1))
 
 💬 Quote of the day:
 > In God we trust, all others bring data. — W. Edwards Deming
