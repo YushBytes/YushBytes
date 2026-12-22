@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-21 (UTC)**
+📅 **2026-12-22 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Villanova-2B: European Open Multilingual and Multimodal Language Models** — *Stefano Simonazzi et al.* ([link](http://arxiv.org/abs/2612.31152v1))
+> **OmegaLoop: Towards Scalable Deep Looping in Language Models** — *Jingbo Zhou et al.* ([link](http://arxiv.org/abs/2612.35519v1))
 
 💬 Quote of the day:
-> In God we trust, all others bring data. — W. Edwards Deming
+> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
 
 <!--END_SECTION:live-->
 
