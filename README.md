@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-22 (UTC)**
+📅 **2026-12-23 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **OmegaLoop: Towards Scalable Deep Looping in Language Models** — *Jingbo Zhou et al.* ([link](http://arxiv.org/abs/2612.35519v1))
+> **Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking** — *Zeyuan Yang et al.* ([link](http://arxiv.org/abs/2612.37717v1))
 
 💬 Quote of the day:
-> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
+> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
 
 <!--END_SECTION:live-->
 
