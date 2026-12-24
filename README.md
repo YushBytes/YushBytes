@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-23 (UTC)**
+📅 **2026-12-24 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking** — *Zeyuan Yang et al.* ([link](http://arxiv.org/abs/2612.37717v1))
+> **SolarWM-Lite: Less Is More for Interactive World Models** — *Junchao Huang et al.* ([link](http://arxiv.org/abs/2612.39765v1))
 
 💬 Quote of the day:
-> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
+> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
 
 <!--END_SECTION:live-->
 
