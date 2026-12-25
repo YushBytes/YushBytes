@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-24 (UTC)**
+📅 **2026-12-25 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **SolarWM-Lite: Less Is More for Interactive World Models** — *Junchao Huang et al.* ([link](http://arxiv.org/abs/2612.39765v1))
+> **RGBX-SR: RGB-Guided Intrinsic Super-Resolution** — *George Z. Wei et al.* ([link](http://arxiv.org/abs/2612.41449v1))
 
 💬 Quote of the day:
 > The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
