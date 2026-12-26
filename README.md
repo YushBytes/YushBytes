@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-25 (UTC)**
+📅 **2026-12-26 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **RGBX-SR: RGB-Guided Intrinsic Super-Resolution** — *George Z. Wei et al.* ([link](http://arxiv.org/abs/2612.41449v1))
+> **Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models** — *Georgios Athanasiou et al.* ([link](http://arxiv.org/abs/2612.41252v1))
 
 💬 Quote of the day:
-> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
+> In God we trust, all others bring data. — W. Edwards Deming
 
 <!--END_SECTION:live-->
 
