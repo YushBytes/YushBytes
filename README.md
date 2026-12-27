@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-26 (UTC)**
+📅 **2026-12-27 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models** — *Georgios Athanasiou et al.* ([link](http://arxiv.org/abs/2612.41252v1))
+> **Deslopper** — *Siva Rajesh Kasa et al.* ([link](http://arxiv.org/abs/2612.41139v1))
 
 💬 Quote of the day:
-> In God we trust, all others bring data. — W. Edwards Deming
+> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
 
 <!--END_SECTION:live-->
 
