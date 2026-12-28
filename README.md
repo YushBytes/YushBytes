@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-27 (UTC)**
+📅 **2026-12-28 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Deslopper** — *Siva Rajesh Kasa et al.* ([link](http://arxiv.org/abs/2612.41139v1))
+> **Allo3DLM: Video-Free Motion Captioning in the Context of Environment** — *Dominik Hollidt et al.* ([link](http://arxiv.org/abs/2612.41351v1))
 
 💬 Quote of the day:
-> A model is a lie that helps you see the truth. — Howard Skipper (paraphrased)
+> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
 
 <!--END_SECTION:live-->
 
