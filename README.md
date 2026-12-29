@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-28 (UTC)**
+📅 **2026-12-29 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Allo3DLM: Video-Free Motion Captioning in the Context of Environment** — *Dominik Hollidt et al.* ([link](http://arxiv.org/abs/2612.41351v1))
+> **An $H$-space structure on $S^7$ in homotopy type theory** — *Perry Hart* ([link](http://arxiv.org/abs/2612.45268v1))
 
 💬 Quote of the day:
-> It's not who has the best algorithm that wins, it's who has the most data. — Andrew Ng
+> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
 
 <!--END_SECTION:live-->
 
