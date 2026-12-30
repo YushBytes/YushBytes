@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-29 (UTC)**
+📅 **2026-12-30 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **An $H$-space structure on $S^7$ in homotopy type theory** — *Perry Hart* ([link](http://arxiv.org/abs/2612.45268v1))
+> **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations** — *Suhwan Choi et al.* ([link](http://arxiv.org/abs/2612.47164v1))
 
 💬 Quote of the day:
 > The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
