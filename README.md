@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-30 (UTC)**
+📅 **2026-12-31 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations** — *Suhwan Choi et al.* ([link](http://arxiv.org/abs/2612.47164v1))
+> **Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks** — *K. M. S. S. Kumarasingha et al.* ([link](http://arxiv.org/abs/2612.48971v1))
 
 💬 Quote of the day:
 > The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
