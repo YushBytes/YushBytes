@@ -42,13 +42,13 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2026-12-31 (UTC)**
+📅 **2027-01-01 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks** — *K. M. S. S. Kumarasingha et al.* ([link](http://arxiv.org/abs/2612.48971v1))
+> **Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading** — *Ziyang Xu et al.* ([link](http://arxiv.org/abs/2612.51113v1))
 
 💬 Quote of the day:
-> The question of whether a computer can think is no more interesting than the question of whether a submarine can swim. — Edsger Dijkstra
+> Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
 
 <!--END_SECTION:live-->
 
