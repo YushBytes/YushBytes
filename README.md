@@ -42,10 +42,10 @@ print(me.say_hi())
 ## 🔴 Live Feed *(auto-updated daily by a GitHub Action — see `scripts/update_readme.py`)*
 
 <!--START_SECTION:live-->
-📅 **2027-01-01 (UTC)**
+📅 **2027-01-02 (UTC)**
 
 📄 Today's random paper from arXiv:
-> **Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading** — *Ziyang Xu et al.* ([link](http://arxiv.org/abs/2612.51113v1))
+> **Decision Boundaries and Selective Risk in Reasoning Verification** — *Haitian Zhong et al.* ([link](http://arxiv.org/abs/2612.50972v1))
 
 💬 Quote of the day:
 > Machine learning is the last invention humanity will ever need to make. — Nick Bostrom
